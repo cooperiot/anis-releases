@@ -1,9 +1,9 @@
 {
   "package_name": "site.cooperiot.anees",
-  "version_code": 3,
-  "version_name": "1.2",
-  "apk_name": "anis-v1.2.apk",
-  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.2/anis-v1.2.apk",
-  "sha256": "f8ecba93affe05ba33bd485edc72226ab5af2c3b48158d52c2e25dd87c763e44",
-  "release_notes": "تحسين نظام التحديث الداخلي وواجهة الإعدادات مع إمكانية إخفاء ويدجت التحميل واستمراره في الخلفية."
+  "version_code": 4,
+  "version_name": "1.3",
+  "apk_name": "anis-v1.3.apk",
+  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.3/anis-v1.3.apk",
+  "sha256": "cf89b610c55c0b3e96f8a1800a0a868b8ef5cb98c07638c3afac3f089c8feb9a",
+  "release_notes": "إضافة مواقيت الصلاة وويدجت الشاشة الرئيسية والأذكار الشائعة مع تحسينات التحديث الداخلي."
 }
