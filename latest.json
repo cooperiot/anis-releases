@@ -1,9 +1,9 @@
 {
   "package_name": "site.cooperiot.anees",
-  "version_code": 8,
-  "version_name": "1.7",
-  "apk_name": "anis-v1.7.apk",
-  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.7/anis-v1.7.apk",
-  "sha256": "702f85701e3bb9e7056fa7f5f161454779268a7750ced07dfaf00df1da055d43",
-  "release_notes": "إصلاح صلاحية الوصول للموقع وتحسين تحديد الموقع الحالي عبر GPS والشبكة مع الإبقاء على زر إضافة الويدجت."
+  "version_code": 9,
+  "version_name": "1.8",
+  "apk_name": "anis-v1.8.apk",
+  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.8/anis-v1.8.apk",
+  "sha256": "30348e865a9fb2d9fa505194b67d19ec8ce392f5b1a0ac54d718621305b5e06f",
+  "release_notes": "إزالة زر الويدجت من صفحة الصلاة، توسيع قائمة المدن والقرى والبحث خاصة في قنا والبحيرة، وتحسين مؤشر تحميل تحديد الموقع وإعادة المحاولة."
 }
