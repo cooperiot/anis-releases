@@ -1,9 +1,9 @@
 {
   "package_name": "site.cooperiot.anees",
-  "version_code": 9,
-  "version_name": "1.8",
-  "apk_name": "anis-v1.8.apk",
-  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.8/anis-v1.8.apk",
-  "sha256": "30348e865a9fb2d9fa505194b67d19ec8ce392f5b1a0ac54d718621305b5e06f",
-  "release_notes": "إزالة زر الويدجت من صفحة الصلاة، توسيع قائمة المدن والقرى والبحث خاصة في قنا والبحيرة، وتحسين مؤشر تحميل تحديد الموقع وإعادة المحاولة."
+  "version_code": 10,
+  "version_name": "1.9",
+  "apk_name": "anis-v1.9.apk",
+  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.9/anis-v1.9.apk",
+  "sha256": "0af0eea0d4f20736a7c8a9720d807bc37cffd1d3f970c70d65c4716ff7d3d9b1",
+  "release_notes": "إصلاح مشكلة انهيار التطبيق عند التشغيل في نسخة Release (تعارض R8 packageScope مع kotlin.collections) والتحقق من تشغيل التطبيق فعلياً."
 }
