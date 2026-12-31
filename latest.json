@@ -1,9 +1,9 @@
 {
   "package_name": "site.cooperiot.anees",
-  "version_code": 7,
-  "version_name": "1.6",
-  "apk_name": "anis-v1.6.apk",
-  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.6/anis-v1.6.apk",
-  "sha256": "90d3939553224399c29a2ddb5aedfdb398b202a5d86840fdd52ee87430126d8b",
-  "release_notes": "نوافذ منبثقة تلقائية للتحديث والتثبيت، تكبير متناسب لخط وعناصر الويدجت حسب المساحة، وإضافة الأذكار المشهورة لأي من الأقسام الثلاثة."
+  "version_code": 8,
+  "version_name": "1.7",
+  "apk_name": "anis-v1.7.apk",
+  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.7/anis-v1.7.apk",
+  "sha256": "702f85701e3bb9e7056fa7f5f161454779268a7750ced07dfaf00df1da055d43",
+  "release_notes": "إصلاح صلاحية الوصول للموقع وتحسين تحديد الموقع الحالي عبر GPS والشبكة مع الإبقاء على زر إضافة الويدجت."
 }
