@@ -1,9 +1,9 @@
 {
   "package_name": "site.cooperiot.anees",
-  "version_code": 10,
-  "version_name": "1.9",
-  "apk_name": "anis-v1.9.apk",
-  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.9/anis-v1.9.apk",
-  "sha256": "0af0eea0d4f20736a7c8a9720d807bc37cffd1d3f970c70d65c4716ff7d3d9b1",
-  "release_notes": "إصلاح مشكلة انهيار التطبيق عند التشغيل في نسخة Release (تعارض R8 packageScope مع kotlin.collections) والتحقق من تشغيل التطبيق فعلياً."
+  "version_code": 11,
+  "version_name": "1.10",
+  "apk_name": "anis-v1.10.apk",
+  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.10/anis-v1.10.apk",
+  "sha256": "07a2f2f21d6d0e907b22578377e8db5c61a855cd4f637ac684b35b4748fed070",
+  "release_notes": "إضافة التاريخ الهجري إلى ويدجت مواقيت الصلاة، وتنبيهات قبل الصلاة بمدة قابلة للتخصيص لكل صلاة، وتثبيت محاذاة السطور، وحفظ الموقع بعد أول تشغيل."
 }
