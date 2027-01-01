@@ -1,9 +1,9 @@
 {
   "package_name": "site.cooperiot.anees",
-  "version_code": 11,
-  "version_name": "1.10",
-  "apk_name": "anis-v1.10.apk",
-  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.10/anis-v1.10.apk",
-  "sha256": "07a2f2f21d6d0e907b22578377e8db5c61a855cd4f637ac684b35b4748fed070",
-  "release_notes": "إضافة التاريخ الهجري إلى ويدجت مواقيت الصلاة، وتنبيهات قبل الصلاة بمدة قابلة للتخصيص لكل صلاة، وتثبيت محاذاة السطور، وحفظ الموقع بعد أول تشغيل."
+  "version_code": 12,
+  "version_name": "1.11",
+  "apk_name": "anis-v1.11.apk",
+  "download_url": "https://github.com/cooperiot/anis-releases/releases/download/v1.11/anis-v1.11.apk",
+  "sha256": "e306bdccff3d780b4d23af06dca993aeb5f2233ec1b39080312ae56050cfd6f0",
+  "release_notes": "تحسين تحجيم خطوط ويدجت مواقيت الصلاة بالاعتماد على عرض الودجت، والتحكم بالمسافات الرأسية عبر الارتفاع دون تقليص الخطوط."
 }
